@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        article {
+            height: 300px;
+            width: 300px;
+            background-color: white;
+            margin-left: 250px;
+            margin-top: 100px;
+            border-radius: 10px;
+            padding: 20px 0 20px 0;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+            align-items: center;
+            overflow: scroll;
+            box-shadow: 0 0 5px 5px gray;
+        }
+
+        ::-webkit-scrollbar {
+            display: none;
+        }
+
+        section {
+            display: flex;
+        }
+
+        input {
+            height: 40px;
+            width: 200px;
+            border: none;
+            outline: none;
+            border-radius: 50px 0 0 50px;
+            background-color: aqua;
+            padding-left: 15px;
+            font-size: 16px;
+
+        }
+
+        button {
+            height: 40px;
+            width: 80px;
+            border: none;
+            border-radius: 0 50px 50px 0;
+            background-color: greenyellow;
+            font-family: sans-serif;
+            font-size: 16px;
+            color: white;
+        }
+
+        ul {
+            display: flex;
+            flex-direction: column;
+            gap: 5px;
+        }
+
+        ul>li {
+            background-color: deeppink;
+            overflow: hidden;
+            width: 270px;
+            height: 40px;
+            border-radius: 10px;
+            padding: 10px;
+            color: white;
+            font-family: sans-serif;
+        }
+    </style>
+</head>
+
+<body>
+    <article>
+        <section>
+            <input type="text" id="txt">
+            <button onclick="add()">Add task</button>
+        </section>
+        <ul type="none">
+        </ul>
+    </article>
+
+    <script src="./todolist.js"></script>
+</body>
+
+</html>
